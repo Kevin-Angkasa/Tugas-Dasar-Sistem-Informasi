@@ -1,0 +1,5 @@
+Kevin .gitignore
+node_modules/
+*.log
+*.tmp
+*.cache
